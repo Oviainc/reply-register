@@ -1,0 +1,59 @@
+# Registre des demandes
+
+**Un registre des demandes trilingue pour les petites entreprises, local d'abord, aucun compte, aucun abonnement.**
+
+**Outil en ligne :** https://oviainc.github.io/reply-register/
+
+![Flux de travail : consigner la demande, minuteur de première réponse, relance à partir du registre](assets/workflow.svg)
+
+![Aperçu de l'outil : tableau du registre et chiffres du tableau de bord](assets/preview.svg)
+
+## Ce que nous avons construit
+
+Nous avons construit ce registre contre la façon silencieuse dont les petites entreprises perdent du travail : une demande arrive, la journée avance, et au moment où quelqu'un répond, la personne qui a écrit est déjà partie ailleurs. La demande n'a jamais été refusée. La réponse n'est simplement jamais arrivée à temps. Ici, chaque demande se consigne une fois, se chronomètre dès son arrivée et se relance à partir de son propre registre.
+
+Avec cet outil, nous :
+
+- Consignons **chaque demande entrante** au même endroit : date et heure de réception, canal (courriel, téléphone, formulaire web, réseaux sociaux, en personne ou autre), nom du contact, coordonnée du contact, objet et langue de la demande (français, anglais ou espagnol)
+- Gardons un **minuteur de première réponse en direct** sur chaque demande ouverte, qui compte le temps écoulé depuis son arrivée, pour que l'attente soit visible sur le registre au lieu de vivre dans les mémoires
+- Consignons le moment où la **première réponse est envoyée**, sur la demande elle-même, pour que le temps de réponse soit un fait du registre et non une estimation après coup
+- Enregistrons un **délai cible de première réponse en heures** (8 heures par défaut) sur le profil de l'entreprise, et jugeons chaque demande ouverte par rapport à ce seul délai
+- Voyons le registre en un coup d'oeil sur un **tableau de bord** : demandes ouvertes, demandes répondues, temps moyen de première réponse pour les demandes déjà répondues, et nombre de demandes au-delà du délai
+- Lisons la **liste des demandes en retard** sur le même tableau de bord : chaque demande ouverte qui attend depuis plus longtemps que le délai cible, nommée avec son contact, son objet et sa durée d'ouverture
+- Composons un **brouillon de relance** pour toute demande ouverte ou répondue, en français, en anglais ou en espagnol, construit à partir du seul registre : le nom du contact, l'objet, le nom de l'entreprise, et soit la durée d'ouverture de la demande, soit la date d'envoi de la première réponse
+- **Consignons chaque relance sur la demande** lorsqu'un brouillon est composé, avec sa date et sa langue, pour que le registre montre combien de fois une personne a déjà reçu un message, et quand
+- Gardons un **profil d'entreprise** (nom et contact) sur lequel les brouillons s'appuient, pour que chaque relance porte le bon nom et la bonne façon de répondre
+- Exportons et importons une **sauvegarde JSON** de tout : demandes, relances, profil de l'entreprise et délai cible
+
+## Pour qui nous l'avons construit
+
+Travailleuses et travailleurs autonomes, métiers spécialisés, consultantes et consultants, studios, commerces et petites équipes de service qui reçoivent des demandes par plus d'un canal, y répondent entre d'autres tâches, et travaillent avec des contacts dans plus d'une langue. Surtout les équipes qui savent que des demandes restent sans réponse, sans pouvoir dire lesquelles, combien de temps elles ont attendu, ni si quelqu'un a relancé.
+
+## Trilingue, correctement
+
+L'interface bascule entre **français, English et Español**, et chaque libellé suit : le tableau de bord, le formulaire, le registre, la rédaction et les réglages. Chaque demande porte aussi sa propre langue, consignée au moment de son enregistrement, et les brouillons de relance se composent en français, en anglais ou en espagnol, au choix pour chaque brouillon. La formulation de chaque langue est écrite dans cette langue, et non passée par une traduction mot à mot automatique.
+
+## Comment l'avantage se construit
+
+- **Vos données s'accumulent ici.** Chaque demande consignée, chaque première réponse chronométrée et chaque relance enregistrée rendent le registre plus fidèle à la vitesse réelle de réponse de l'entreprise. Cet historique croissant et structuré est un coût de changement qu'aucune boîte de réception vide ne peut égaler.
+- **La profondeur des langues est le créneau.** Les outils de réception mondiaux ajoutent souvent les langues comme une mince couche de traduction. Nous avons écrit tout le flux, l'interface et les brouillons, en français, en anglais et en espagnol dès le départ.
+- **Le minuteur est lié au registre.** L'attente, le délai cible et la réponse siègent sur la même demande, pour que le retard se lise dans le registre lui-même : quelle demande dérive, et de combien, se voit avant que l'attente ne coûte le travail, au lieu d'être reconstruit de mémoire plus tard.
+- **Les relances restent honnêtes.** Un brouillon construit à partir du seul registre ne peut dire que ce que le registre soutient : qui a écrit, à quel sujet, et depuis combien de temps l'attente dure. Rien n'est inventé pour remplir un modèle.
+- **L'outil s'insère dans le travail quotidien.** Consigner, répondre et relancer ne sont pas des tâches ponctuelles ; c'est le rythme quotidien qui fait gagner du travail. Un outil qui siège dans ce rythme reste.
+- **Les contacts le voient.** Chaque relance qu'un contact reçoit a été composée depuis un registre qui a chronométré l'attente, et ce soin se voit dans la réponse elle-même.
+
+## Local d'abord et privé
+
+Il n'y a ni compte ni serveur. Tout est stocké uniquement dans le stockage local du navigateur, sur l'appareil où l'outil est utilisé. Rien n'est envoyé nulle part. Exportez une sauvegarde régulièrement, et importez-la sur un autre appareil au besoin.
+
+## Utilisation
+
+Ouvrez l'outil, ajoutez une fois le nom et le contact de l'entreprise, fixez le délai cible de première réponse, et consignez la prochaine demande dès son arrivée. Aucune étape d'inscription ne se met en travers.
+
+## La version gérée : Never Miss a Customer
+
+Le Registre des demandes est la porte d'entrée gratuite de **Never Miss a Customer**, le système OVIA qui veille à ce que chaque demande reçoive une réponse à temps. Le registre, les minuteurs et les brouillons de relance vivent ici, dans le navigateur, sans frais, et les registres restent les vôtres. Lorsque le volume dépasse le temps disponible, le système géré reprend le même rythme : chaque canal surveillé à mesure que les demandes arrivent, chaque première réponse chronométrée par rapport au délai cible, chaque demande en retard signalée avant que l'attente ne devienne un client perdu, et des relances préparées à partir du registre pour chaque demande ouverte. L'outil reste gratuit dans tous les cas ; le service est simplement là lorsque le travail mérite d'être confié.
+
+## Licence
+
+MIT, voir `LICENSE`.
