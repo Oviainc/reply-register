@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="260" viewBox="0 0 1060 260">
+<rect width="1060" height="260" fill="#f4f4f4"/>
+<text x="530" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#111111">Log the enquiry - First response timer - Follow-up from the record</text>
+<g font-family="Arial,sans-serif" font-size="16" fill="#111111">
+<g><rect x="30" y="80" width="300" height="110" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/><text x="180" y="125" text-anchor="middle" font-weight="700">1. Log the enquiry</text><text x="180" y="152" text-anchor="middle" font-size="13" fill="#666666">Channel, contact, subject,</text><text x="180" y="170" text-anchor="middle" font-size="13" fill="#666666">date and time received</text></g>
+<text x="345" y="140" font-size="26">-&gt;</text>
+<g><rect x="380" y="80" width="300" height="110" rx="14" fill="#ffffff" stroke="#111111" stroke-width="2"/><text x="530" y="125" text-anchor="middle" font-weight="700">2. First response timer</text><text x="530" y="152" text-anchor="middle" font-size="13" fill="#666666">Live wait on every open enquiry,</text><text x="530" y="170" text-anchor="middle" font-size="13" fill="#666666">overdue past the saved target</text></g>
+<text x="695" y="140" font-size="26">-&gt;</text>
+<g><rect x="730" y="80" width="300" height="110" rx="14" fill="#111111"/><text x="880" y="125" text-anchor="middle" font-weight="700" fill="#ffffff">3. Follow-up from the record</text><text x="880" y="152" text-anchor="middle" font-size="13" fill="#cccccc">Draft built only from the record,</text><text x="880" y="170" text-anchor="middle" font-size="13" fill="#cccccc">logged with its date</text></g>
+</g>
+</svg>
