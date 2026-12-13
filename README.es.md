@@ -14,6 +14,7 @@ Construimos este registro contra la forma silenciosa en que las pequeñas empres
 
 Con esta herramienta, podemos:
 
+- Abrimos con una **empresa ficticia de demostración**, Verano Studio, cuyas consultas de demostración en inglés, francés y español llevan un aviso claramente indicado, para que los temporizadores, la lista de vencidas y los borradores de seguimiento ya tengan con qué trabajar; un clic borra la demostración para siempre y empieza de vacío
 - Registrar **cada consulta entrante** en un solo lugar: fecha y hora de recepción, canal (correo, teléfono, formulario web, redes sociales, en persona u otro), nombre del contacto, dato de contacto, asunto e idioma de la consulta (español, inglés o francés)
 - Mantener un **temporizador de primera respuesta en vivo** en cada consulta abierta, que cuenta el tiempo desde su llegada, para que la espera sea visible en el registro en lugar de vivir en la memoria
 - Registrar el momento en que se envía la **primera respuesta**, en la propia consulta, para que el tiempo de respuesta sea un hecho del registro y no una estimación posterior
@@ -29,9 +30,9 @@ Con esta herramienta, podemos:
 
 Profesionales independientes, oficios, consultoría, estudios, comercios y pequeños equipos de servicio que reciben consultas por más de un canal, las responden entre otras tareas y trabajan con contactos en más de un idioma. En especial, equipos que saben que las consultas quedan sin respuesta, pero no pueden señalar cuáles, cuánto esperaron ni si alguien hizo seguimiento.
 
-## Trilingüe, como debe ser
+## Idiomas, como debe ser
 
-La interfaz cambia entre **español, English y Français**, y cada etiqueta se mueve con ella: el panel, el formulario, el registro, la redacción y los ajustes. Cada consulta lleva también su propio idioma, registrado cuando se anota, y los borradores de seguimiento se redactan en español, inglés o francés, a elección por borrador. La redacción de cada idioma está escrita en ese idioma, y no pasada por una traducción automática palabra por palabra.
+La interfaz lleva el conjunto completo de idiomas de OVIA: un **selector de 76 idiomas**, el inglés como fuente, los textos de interfaz en francés y español redactados a mano, y los otros 73 idiomas pasando por el mismo flujo de traducción que el sitio de OVIA. Cada etiqueta sigue la elección: el panel, el formulario, el registro, la redacción y los ajustes. Cada consulta lleva también **su propio idioma**, registrado cuando se anota, y los borradores de seguimiento se redactan en español, inglés o francés, a elección por borrador. La redacción de cada uno de esos tres idiomas está escrita en ese idioma, y no pasada por una traducción automática palabra por palabra.
 
 ## Cómo funciona la ventaja
 

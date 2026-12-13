@@ -14,6 +14,7 @@ Nous avons construit ce registre contre la façon silencieuse dont les petites e
 
 Avec cet outil, nous :
 
+- Ouvrons sur une **entreprise fictive de démonstration**, Verano Studio, dont les demandes de démonstration en anglais, en français et en espagnol portent une bannière clairement indiquée, pour que les minuteurs, la liste des retards et les brouillons de relance aient déjà de quoi travailler ; un clic efface la démonstration définitivement et repart de zéro
 - Consignons **chaque demande entrante** au même endroit : date et heure de réception, canal (courriel, téléphone, formulaire web, réseaux sociaux, en personne ou autre), nom du contact, coordonnée du contact, objet et langue de la demande (français, anglais ou espagnol)
 - Gardons un **minuteur de première réponse en direct** sur chaque demande ouverte, qui compte le temps écoulé depuis son arrivée, pour que l'attente soit visible sur le registre au lieu de vivre dans les mémoires
 - Consignons le moment où la **première réponse est envoyée**, sur la demande elle-même, pour que le temps de réponse soit un fait du registre et non une estimation après coup
@@ -29,9 +30,9 @@ Avec cet outil, nous :
 
 Travailleuses et travailleurs autonomes, métiers spécialisés, consultantes et consultants, studios, commerces et petites équipes de service qui reçoivent des demandes par plus d'un canal, y répondent entre d'autres tâches, et travaillent avec des contacts dans plus d'une langue. Surtout les équipes qui savent que des demandes restent sans réponse, sans pouvoir dire lesquelles, combien de temps elles ont attendu, ni si quelqu'un a relancé.
 
-## Trilingue, correctement
+## Les langues, correctement
 
-L'interface bascule entre **français, English et Español**, et chaque libellé suit : le tableau de bord, le formulaire, le registre, la rédaction et les réglages. Chaque demande porte aussi sa propre langue, consignée au moment de son enregistrement, et les brouillons de relance se composent en français, en anglais ou en espagnol, au choix pour chaque brouillon. La formulation de chaque langue est écrite dans cette langue, et non passée par une traduction mot à mot automatique.
+L'interface porte l'ensemble complet des langues OVIA : un **sélecteur de 76 langues**, l'anglais comme source, les libellés français et espagnols rédigés à la main, et les 73 autres langues passant par le même flux de traduction que le site OVIA. Chaque libellé suit le choix : le tableau de bord, le formulaire, le registre, la rédaction et les réglages. Chaque demande porte aussi **sa propre langue**, consignée au moment de son enregistrement, et les brouillons de relance se composent en français, en anglais ou en espagnol, au choix pour chaque brouillon. La formulation de chacune de ces trois langues est écrite dans cette langue, et non passée par une traduction mot à mot automatique.
 
 ## Comment l'avantage se construit
 

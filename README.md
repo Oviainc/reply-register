@@ -14,6 +14,7 @@ We built this register for the quiet way small businesses lose work: an enquiry 
 
 With this tool, we:
 
+- Open on a **fictional demo business**, Verano Studio, whose demo enquiries in English, French and Spanish sit under a plainly labelled banner, so the timers, the overdue list and the follow-up drafts already have something to work on; one click clears the demo permanently and starts empty
 - Log **every incoming enquiry** in one place: date and time received, channel (email, phone, web form, social, walk-in, or other), contact name, contact detail, subject, and the language of the enquiry (English, French, or Spanish)
 - Keep a **live first-response timer** on every open enquiry, counting the time since it arrived, so the wait is visible on the record instead of living in memory
 - Record the moment the **first response is sent**, on the enquiry itself, so the response time is a fact on the register and not a guess afterwards
@@ -29,9 +30,9 @@ With this tool, we:
 
 Freelancers, trades, consultants, studios, shops, and small service teams who receive enquiries through more than one channel, answer them between other work, and work with contacts in more than one language. Especially teams who know enquiries go quiet, but cannot point to which ones, how long they waited, or whether anyone followed up.
 
-## Trilingual, properly
+## Languages, properly
 
-The interface switches between **English, Français, and Español**, and every label moves with it: the dashboard, the form, the register, the composer, and the settings. Each enquiry also carries its own language, recorded when it is logged, and follow-up drafts compose in English, French, or Spanish, chosen per draft. The wording in each language is written in that language, not passed through word-for-word machine translation.
+The interface carries the full OVIA language set: a **76-language picker**, English as the source, the French and Spanish interface wording written by hand, and the other 73 languages running through the same translate flow as the OVIA site. Every label moves with the pick: the dashboard, the form, the register, the composer, and the settings. Each enquiry also carries its **own language**, recorded when it is logged, and follow-up drafts compose in English, French, or Spanish, chosen per draft. The wording in each of those three languages is written in that language, not passed through word-for-word machine translation.
 
 ## How the moat works
 
