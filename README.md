@@ -1,6 +1,6 @@
 # Reply Register
 
-**A trilingual enquiry register for small businesses, local-first, no account, no subscription.**
+**A local-first enquiry register for small businesses: follow-up drafts written in English, French and Spanish, an interface in 76 languages, no account, no subscription.**
 
 **Live tool:** https://oviainc.github.io/reply-register/
 
@@ -37,7 +37,7 @@ The interface carries the full OVIA language set: a **76-language picker**, Engl
 ## How the moat works
 
 - **Your data accumulates here.** Every enquiry we log, every first response we time, and every follow-up we record makes the register a truer picture of how quickly the business actually answers. That growing, structured history is a switching cost no blank inbox can match.
-- **Language depth is the niche.** Global inbox tools often add languages as a thin translation layer. We wrote the full workflow, interface and drafts, in English, French, and Spanish from the start.
+- **Language depth is the niche.** Global inbox tools often add languages as a thin translation layer. We wrote the full workflow and the drafts in English, French, and Spanish from the start, and the interface carries 76 languages.
 - **The timer is tied to the record.** The wait, the target, and the response all sit on the same enquiry, so lateness is read from the record itself: which enquiry is drifting, and by how much, is visible before the wait costs the work, not reconstructed from memory later.
 - **Follow-ups stay honest.** A draft built only from the record can only say what the record supports: who asked, what about, and how long the wait has been. Nothing is invented to fill a template.
 - **It embeds in the daily workflow.** Logging, answering, and following up are not one-off tasks; they are the daily rhythm of winning work. A tool that sits in that rhythm stays.

@@ -1,6 +1,6 @@
 # Registro de consultas
 
-**Un registro de consultas trilingüe para pequeñas empresas, local ante todo, sin cuenta, sin suscripción.**
+**Un registro de consultas para pequeñas empresas, local ante todo, sin cuenta, sin suscripción: borradores de seguimiento escritos en español, inglés y francés, interfaz en 76 idiomas.**
 
 **Herramienta en vivo:** https://oviainc.github.io/reply-register/
 
@@ -37,7 +37,7 @@ La interfaz lleva el conjunto completo de idiomas de OVIA: un **selector de 76 i
 ## Cómo funciona la ventaja
 
 - **Sus datos se acumulan aquí.** Cada consulta registrada, cada primera respuesta cronometrada y cada seguimiento anotado hacen que el registro sea una imagen más fiel de la rapidez real con la que responde el negocio. Ese historial creciente y estructurado es un costo de cambio que ninguna bandeja de entrada vacía puede igualar.
-- **La profundidad de idiomas es el nicho.** Las herramientas mundiales de bandeja de entrada suelen añadir idiomas como una capa fina de traducción. Escribimos todo el flujo, la interfaz y los borradores, en español, inglés y francés desde el principio.
+- **La profundidad de idiomas es el nicho.** Las herramientas mundiales de bandeja de entrada suelen añadir idiomas como una capa fina de traducción. Escribimos todo el flujo y los borradores, en español, inglés y francés desde el principio, y la interfaz lleva 76 idiomas.
 - **El temporizador está ligado al registro.** La espera, el objetivo y la respuesta están en la misma consulta, para que el retraso se lea desde el propio registro: qué consulta se está desviando, y por cuánto, se ve antes de que la espera cueste el trabajo, y no reconstruido de memoria después.
 - **Los seguimientos se mantienen honestos.** Un borrador construido solo desde el registro solo puede decir lo que el registro respalda: quién escribió, sobre qué, y cuánto lleva la espera. Nada se inventa para rellenar una plantilla.
 - **Se integra en el trabajo diario.** Registrar, responder y hacer seguimiento no son tareas puntuales; son el ritmo diario de ganar trabajo. Una herramienta que se sienta en ese ritmo permanece.

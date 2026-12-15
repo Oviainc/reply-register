@@ -1,6 +1,6 @@
 # Registre des demandes
 
-**Un registre des demandes trilingue pour les petites entreprises, local d'abord, aucun compte, aucun abonnement.**
+**Un registre des demandes pour les petites entreprises, local d'abord, aucun compte, aucun abonnement : brouillons de relance écrits en français, anglais et espagnol, interface en 76 langues.**
 
 **Outil en ligne :** https://oviainc.github.io/reply-register/
 
@@ -37,7 +37,7 @@ L'interface porte l'ensemble complet des langues OVIA : un **sélecteur de 76 la
 ## Comment l'avantage se construit
 
 - **Vos données s'accumulent ici.** Chaque demande consignée, chaque première réponse chronométrée et chaque relance enregistrée rendent le registre plus fidèle à la vitesse réelle de réponse de l'entreprise. Cet historique croissant et structuré est un coût de changement qu'aucune boîte de réception vide ne peut égaler.
-- **La profondeur des langues est le créneau.** Les outils de réception mondiaux ajoutent souvent les langues comme une mince couche de traduction. Nous avons écrit tout le flux, l'interface et les brouillons, en français, en anglais et en espagnol dès le départ.
+- **La profondeur des langues est le créneau.** Les outils de réception mondiaux ajoutent souvent les langues comme une mince couche de traduction. Nous avons écrit tout le flux et les brouillons, en français, en anglais et en espagnol dès le départ, et l'interface porte 76 langues.
 - **Le minuteur est lié au registre.** L'attente, le délai cible et la réponse siègent sur la même demande, pour que le retard se lise dans le registre lui-même : quelle demande dérive, et de combien, se voit avant que l'attente ne coûte le travail, au lieu d'être reconstruit de mémoire plus tard.
 - **Les relances restent honnêtes.** Un brouillon construit à partir du seul registre ne peut dire que ce que le registre soutient : qui a écrit, à quel sujet, et depuis combien de temps l'attente dure. Rien n'est inventé pour remplir un modèle.
 - **L'outil s'insère dans le travail quotidien.** Consigner, répondre et relancer ne sont pas des tâches ponctuelles ; c'est le rythme quotidien qui fait gagner du travail. Un outil qui siège dans ce rythme reste.
