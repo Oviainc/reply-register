@@ -24,7 +24,9 @@ With this tool, we:
 - Compose a **follow-up draft** for any open or responded enquiry, in English, French, or Spanish, built only from the record: the contact name, the subject, the business name, and either how long the enquiry has been open or when the first response went out
 - **Log every follow-up on the enquiry** when a draft is composed, with its date and language, so the register shows how many times a person has already been written to, and when
 - Keep a **business profile** (name and contact) that the drafts draw on, so every follow-up carries the right name and the right way back
-- Export and import a **JSON backup** of everything: enquiries, follow-ups, the business profile, and the response target
+- Record the **outcome of every enquiry**, with its date: became a customer, went elsewhere, no reply, or not a fit; an enquiry with an outcome recorded leaves the open list and the overdue list, and clearing the outcome reopens it
+- Read the **Enquiry outcomes view**: every outcome counted with its share of decided enquiries, the enquiries still open, conversion among decided enquiries and among all enquiries, and the average time to an outcome, all read from the outcomes on record
+- Export and import a **JSON backup** of everything: enquiries, outcomes, follow-ups, the business profile, and the response target
 
 ## Who we built it for
 
@@ -39,6 +41,7 @@ The interface carries the full OVIA language set: a **76-language picker**, Engl
 - **Your data accumulates here.** Every enquiry we log, every first response we time, and every follow-up we record makes the register a truer picture of how quickly the business actually answers. That growing, structured history is a switching cost no blank inbox can match.
 - **Language depth is the niche.** Global inbox tools often add languages as a thin translation layer. We wrote the full workflow and the drafts in English, French, and Spanish from the start, and the interface carries 76 languages.
 - **The timer is tied to the record.** The wait, the target, and the response all sit on the same enquiry, so lateness is read from the record itself: which enquiry is drifting, and by how much, is visible before the wait costs the work, not reconstructed from memory later.
+- **Outcomes close the loop.** A register that only times replies cannot say whether the replies won work. Every recorded outcome turns the register into a conversion record: which enquiries became customers, which went elsewhere, and how long a decision took, in the history of the enquiry itself.
 - **Follow-ups stay honest.** A draft built only from the record can only say what the record supports: who asked, what about, and how long the wait has been. Nothing is invented to fill a template.
 - **It embeds in the daily workflow.** Logging, answering, and following up are not one-off tasks; they are the daily rhythm of winning work. A tool that sits in that rhythm stays.
 - **Contacts see it.** Every follow-up a contact receives was composed from a register that timed the wait, and that care is visible in the reply itself.

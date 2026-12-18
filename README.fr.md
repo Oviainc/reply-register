@@ -24,7 +24,9 @@ Avec cet outil, nous :
 - Composons un **brouillon de relance** pour toute demande ouverte ou répondue, en français, en anglais ou en espagnol, construit à partir du seul registre : le nom du contact, l'objet, le nom de l'entreprise, et soit la durée d'ouverture de la demande, soit la date d'envoi de la première réponse
 - **Consignons chaque relance sur la demande** lorsqu'un brouillon est composé, avec sa date et sa langue, pour que le registre montre combien de fois une personne a déjà reçu un message, et quand
 - Gardons un **profil d'entreprise** (nom et contact) sur lequel les brouillons s'appuient, pour que chaque relance porte le bon nom et la bonne façon de répondre
-- Exportons et importons une **sauvegarde JSON** de tout : demandes, relances, profil de l'entreprise et délai cible
+- Consignons l'**issue de chaque demande**, avec sa date : est devenu client, parti ailleurs, sans réponse, ou ne correspond pas ; une demande dont l'issue est consignée quitte la liste des ouvertes et la liste des retards, et effacer l'issue la rouvre
+- Lisons la **vue Issues des demandes** : chaque issue comptée avec sa part des demandes décidées, les demandes toujours ouvertes, la conversion parmi les demandes décidées et parmi toutes les demandes, et le délai moyen jusqu'à l'issue, le tout lu à partir des issues au registre
+- Exportons et importons une **sauvegarde JSON** de tout : demandes, issues, relances, profil de l'entreprise et délai cible
 
 ## Pour qui nous l'avons construit
 
@@ -39,6 +41,7 @@ L'interface porte l'ensemble complet des langues OVIA : un **sélecteur de 76 la
 - **Vos données s'accumulent ici.** Chaque demande consignée, chaque première réponse chronométrée et chaque relance enregistrée rendent le registre plus fidèle à la vitesse réelle de réponse de l'entreprise. Cet historique croissant et structuré est un coût de changement qu'aucune boîte de réception vide ne peut égaler.
 - **La profondeur des langues est le créneau.** Les outils de réception mondiaux ajoutent souvent les langues comme une mince couche de traduction. Nous avons écrit tout le flux et les brouillons, en français, en anglais et en espagnol dès le départ, et l'interface porte 76 langues.
 - **Le minuteur est lié au registre.** L'attente, le délai cible et la réponse siègent sur la même demande, pour que le retard se lise dans le registre lui-même : quelle demande dérive, et de combien, se voit avant que l'attente ne coûte le travail, au lieu d'être reconstruit de mémoire plus tard.
+- **Les issues bouclent la boucle.** Un registre qui ne chronomètre que les réponses ne peut pas dire si les réponses ont gagné du travail. Chaque issue consignée transforme le registre en un relevé de conversion : quelles demandes sont devenues des clients, lesquelles sont parties ailleurs, et combien de temps une décision a pris, dans l'historique de la demande elle-même.
 - **Les relances restent honnêtes.** Un brouillon construit à partir du seul registre ne peut dire que ce que le registre soutient : qui a écrit, à quel sujet, et depuis combien de temps l'attente dure. Rien n'est inventé pour remplir un modèle.
 - **L'outil s'insère dans le travail quotidien.** Consigner, répondre et relancer ne sont pas des tâches ponctuelles ; c'est le rythme quotidien qui fait gagner du travail. Un outil qui siège dans ce rythme reste.
 - **Les contacts le voient.** Chaque relance qu'un contact reçoit a été composée depuis un registre qui a chronométré l'attente, et ce soin se voit dans la réponse elle-même.

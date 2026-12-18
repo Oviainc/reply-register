@@ -24,7 +24,9 @@ Con esta herramienta, podemos:
 - Redactar un **borrador de seguimiento** para cualquier consulta abierta o respondida, en español, inglés o francés, construido solo desde el registro: el nombre del contacto, el asunto, el nombre del negocio, y cuánto lleva abierta la consulta o cuándo se envió la primera respuesta
 - **Registrar cada seguimiento en la consulta** cuando se redacta un borrador, con su fecha y su idioma, para que el registro muestre cuántas veces ya se escribió a una persona, y cuándo
 - Mantener un **perfil del negocio** (nombre y contacto) del que se nutren los borradores, para que cada seguimiento lleve el nombre correcto y la forma correcta de responder
-- Exportar e importar una **copia de seguridad JSON** de todo: consultas, seguimientos, el perfil del negocio y el tiempo objetivo
+- Registrar el **resultado de cada consulta**, con su fecha: se convirtió en cliente, se fue a otra parte, sin respuesta, o no encaja; una consulta con un resultado registrado sale de la lista de abiertas y de la lista de vencidas, y borrar el resultado la reabre
+- Leer la **vista Resultados de las consultas**: cada resultado contado con su parte de las consultas decididas, las consultas que siguen abiertas, la conversión entre las consultas decididas y entre todas las consultas, y el tiempo medio hasta el resultado, todo leído desde los resultados en el registro
+- Exportar e importar una **copia de seguridad JSON** de todo: consultas, resultados, seguimientos, el perfil del negocio y el tiempo objetivo
 
 ## Para quién lo construimos
 
@@ -39,6 +41,7 @@ La interfaz lleva el conjunto completo de idiomas de OVIA: un **selector de 76 i
 - **Sus datos se acumulan aquí.** Cada consulta registrada, cada primera respuesta cronometrada y cada seguimiento anotado hacen que el registro sea una imagen más fiel de la rapidez real con la que responde el negocio. Ese historial creciente y estructurado es un costo de cambio que ninguna bandeja de entrada vacía puede igualar.
 - **La profundidad de idiomas es el nicho.** Las herramientas mundiales de bandeja de entrada suelen añadir idiomas como una capa fina de traducción. Escribimos todo el flujo y los borradores, en español, inglés y francés desde el principio, y la interfaz lleva 76 idiomas.
 - **El temporizador está ligado al registro.** La espera, el objetivo y la respuesta están en la misma consulta, para que el retraso se lea desde el propio registro: qué consulta se está desviando, y por cuánto, se ve antes de que la espera cueste el trabajo, y no reconstruido de memoria después.
+- **Los resultados cierran el círculo.** Un registro que solo cronometra respuestas no puede decir si las respuestas ganaron trabajo. Cada resultado registrado convierte el registro en un historial de conversión: qué consultas se convirtieron en clientes, cuáles se fueron a otra parte, y cuánto tardó una decisión, en el historial de la propia consulta.
 - **Los seguimientos se mantienen honestos.** Un borrador construido solo desde el registro solo puede decir lo que el registro respalda: quién escribió, sobre qué, y cuánto lleva la espera. Nada se inventa para rellenar una plantilla.
 - **Se integra en el trabajo diario.** Registrar, responder y hacer seguimiento no son tareas puntuales; son el ritmo diario de ganar trabajo. Una herramienta que se sienta en ese ritmo permanece.
 - **Los contactos lo ven.** Cada seguimiento que recibe un contacto se redactó desde un registro que cronometró la espera, y ese cuidado se ve en la propia respuesta.
